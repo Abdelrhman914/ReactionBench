@@ -1,0 +1,21 @@
+REACTION BENCH - TERMS AND CONDITIONS
+
+Reaction Bench is made by Abdelrhman Walid Ali (Abod AI Studio).
+Copyright (c) 2026 Abdelrhman Walid Ali. All rights reserved.
+
+1. What this is
+Reaction Bench is a virtual chemistry lab for studying the qualitative tests of carbohydrates and proteins (Molisch, Benedict-type, Fehling, Seliwanoff, iodine, and others). It is a study simulation. It is not a real laboratory and must not be used as a safety guide for real chemicals.
+
+2. Licence
+You may install and use Reaction Bench for free, for personal study and teaching. You may share the unmodified installer with friends and classmates. You may not sell it, claim it as your own work, or remove the name of its author.
+
+3. Your data
+Reaction Bench works fully offline. It does not collect, send or share any personal data. Your results table and settings are kept only on your own computer.
+
+4. What the installer does
+The installer copies the app into your user folder, adds a Start menu entry and a desktop shortcut, and adds an uninstaller. It does not need administrator rights, does not change system settings and does not install anything else. The app opens in an app window using the Microsoft Edge or Google Chrome that is already on your computer.
+
+5. No warranty
+The app is provided "as is", without any warranty. Results shown in the simulation are for learning and may be simplified. The author is not liable for any loss or damage caused by using it.
+
+By clicking "I Agree" you confirm that you have read and accepted these terms.
